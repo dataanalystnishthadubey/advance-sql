@@ -1,2 +1,2 @@
 # advance-sql
-this repo contains advance SQL Topic Questions with answer
+This repo contains advance SQL Topic Questions with answer
